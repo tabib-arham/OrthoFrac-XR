@@ -143,6 +143,9 @@ The technical validation was performed using a multimodal CNN architecture that 
 - 30 training epochs
 
 ---
+# model achitecture
+model architecture.png
+
 
 # 📊 Model Performance
 
