@@ -143,9 +143,11 @@ The technical validation was performed using a multimodal CNN architecture that 
 - 30 training epochs
 
 ---
-# model achitecture
-model architecture.png
+# 🏗️ Model Architecture
 
+<p align="center">
+  <img src="model%20architecture.png" alt="OrthoFrac-XR Model Architecture" width="900">
+</p>
 
 # 📊 Model Performance
 
